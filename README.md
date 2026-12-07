@@ -25,6 +25,24 @@ Sign up for free, then download each script as a zip. New scripts appear on that
 | Carry | Fireman carry between players with a yes/no request |
 | Safe Zone | Safe zones with server-side damage blocking, weapon holstering and a speed limit |
 | Combat Log | Server-detected combat timer; disconnects during combat are stored, shown to admins and optionally sent to Discord |
+| ATM Robbery | ATM robbery with tools of different speed |
+| Bar | Bar with a kitchen and a drinks counter at the Yellow Jack |
+| Chemical Store | Search chemical shelves for random supplies with a per-player cooldown |
+| Elevator | Elevators with a floor menu and optional job lock per lift |
+| FPS Menu | A small menu with FPS options saved on the player’s computer |
+| Farm Animals | A small farm: buy feed, feed cows and hens, collect and sell |
+| Handbook | In-game handbook with pages in three languages, edited in the config |
+| ID Card | ID card desk and a card shown on screen to nearby players, with data from the framework |
+| Mailbox | Letters between players, written and read at mailboxes and stored in the database |
+| Medicine Bench | A medical crafting bench with timed recipes |
+| Restraint | Hands up, tie with rope, escort, untie or escape |
+| Roleplay Text | Roleplay /me and /do commands shown only to nearby players |
+| Scenery | Config-based static NPCs and props that appear only when a player is near |
+| Shops | Buy food, drinks and basics at 12 shops with server-side prices |
+| Street Doctor | A back-street doctor who heals for money and materials, no records |
+| Supply Market | A supply point that sells hardware and buys your scrap |
+| Vehicle Rental | Rental points that spawn the vehicle on the server and refund the deposit on return |
+| Workshop | A workshop where orders keep running while you are away, stored in the database |
 
 Made for ESX, QBCore, Qbox and standalone. Each zip contains its own README (EN, TR, FR) with requirements and setup. **Free scripts have not been tested in game.** Try every script on a test server first.
 
